@@ -1,0 +1,41 @@
+﻿review,review_length,cleaned_review,sentiment_score,sentiment
+This book is absolutely wonderful and beautifully written.,58,this book is absolutely wonderful and beautifully written,0.925,Positive
+I loved every page of this amazing story.,41,i loved every page of this amazing story,0.65,Positive
+An excellent book with fantastic characters.,44,an excellent book with fantastic characters,0.7,Positive
+The story was inspiring and very enjoyable.,43,the story was inspiring and very enjoyable,0.575,Positive
+A brilliant novel that I highly recommend.,42,a brilliant novel that i highly recommend,0.53,Positive
+Beautiful writing and an unforgettable experience.,50,beautiful writing and an unforgettable experience,0.825,Positive
+This book was engaging and entertaining.,40,this book was engaging and entertaining,0.45,Positive
+I really enjoyed reading this masterpiece.,42,i really enjoyed reading this masterpiece,0.5,Positive
+A great story with an excellent ending.,39,a great story with an excellent ending,0.9,Positive
+One of the best books I have ever read.,39,one of the best books i have ever read,1.0,Positive
+The book was good and interesting.,34,the book was good and interesting,0.6,Positive
+I enjoyed some parts of this story.,35,i enjoyed some parts of this story,0.5,Positive
+The characters were okay and the plot was average.,50,the characters were okay and the plot was average,0.175,Positive
+It was an ordinary book with nothing special.,45,it was an ordinary book with nothing special,0.053571428571428575,Positive
+The story was acceptable but not impressive.,44,the story was acceptable but not impressive,-0.5,Negative
+This book was neither good nor bad.,35,this book was neither good nor bad,5.551115123125783e-17,Positive
+The writing was average and predictable.,40,the writing was average and predictable,-0.175,Negative
+It was a reasonable book to read.,33,it was a reasonable book to read,0.2,Positive
+The book was fine but I expected more.,38,the book was fine but i expected more,0.2722222222222222,Positive
+An average story with average characters.,41,an average story with average characters,-0.15,Negative
+I hated this book and its boring story.,39,i hated this book and its boring story,-0.95,Negative
+The worst book I have ever read.,32,the worst book i have ever read,-1.0,Negative
+The story was disappointing and poorly written.,47,the story was disappointing and poorly written,-0.5,Negative
+I regret buying this boring book.,33,i regret buying this boring book,-1.0,Negative
+The characters were annoying and the plot was terrible.,55,the characters were annoying and the plot was terrible,-0.9,Negative
+A waste of time and money.,26,a waste of time and money,-0.2,Negative
+I did not enjoy this book at all.,33,i did not enjoy this book at all,-0.2,Negative
+The writing was awful and confusing.,36,the writing was awful and confusing,-0.65,Negative
+Very disappointing story with a terrible ending.,48,very disappointing story with a terrible ending,-0.89,Negative
+I would not recommend this book.,32,i would not recommend this book,0.0,Neutral
+A fantastic story with wonderful characters.,44,a fantastic story with wonderful characters,0.7,Positive
+The book was dull and uninteresting.,36,the book was dull and uninteresting,-0.2916666666666667,Negative
+I loved the author's writing style.,35,i loved the authors writing style,0.7,Positive
+This novel was confusing and disappointing.,43,this novel was confusing and disappointing,-0.44999999999999996,Negative
+An enjoyable read with a satisfying ending.,43,an enjoyable read with a satisfying ending,0.5,Positive
+The book was poorly written and boring.,39,the book was poorly written and boring,-0.7,Negative
+The story was touching and beautifully written.,47,the story was touching and beautifully written,0.675,Positive
+I found this book frustrating and awful.,40,i found this book frustrating and awful,-0.7,Negative
+The characters were lovely and the story was great.,51,the characters were lovely and the story was great,0.65,Positive
+It was a disappointing and boring experience.,45,it was a disappointing and boring experience,-0.8,Negative
